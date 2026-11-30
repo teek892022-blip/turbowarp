@@ -200,6 +200,12 @@ This makes HighWarp useful for both functional programming experiments and large
 - Interpreters and virtual machines.
 - Experimental programming paradigms.
 
+## Screenshots
+
+![HighWarp Screenshot 1](highwarp/highwarp.png)
+
+![HighWarp Screenshot 2](highwarp/highwarp_2.png)
+
 ## Installation
 
 1. Open [TurboWarp](https://turbowarp.org/editor).
