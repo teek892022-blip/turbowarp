@@ -72,6 +72,10 @@ Always back up important projects before using this extension.
 
 LuckDuck removes editor restrictions, but it does not guarantee that every possible block arrangement has valid execution semantics.
 
+## Screenshot
+
+![LuckDuck Screenshot](luckduck/luckduck.png)
+
 ## Compatibility
 
 - TurboWarp: Intended platform.
