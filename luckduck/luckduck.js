@@ -1,5 +1,5 @@
-// Name: SuckDuck
-// ID: suckDuck
+// Name: LuckDuck
+// ID: LuckDuck
 // Description: Universal block connections and shape manipulation.
 // Version: 1.2
 // License: MIT
@@ -8,7 +8,7 @@
     "use strict";
 
     if (!Scratch.extensions.unsandboxed) {
-        throw new Error("SuckDuck requires unsandboxed mode.");
+        throw new Error("LuckDuck requires unsandboxed mode.");
     }
 
     let vm = Scratch.vm;
@@ -1791,7 +1791,7 @@
             if (!statementInputs(block).length) {
                 let name =
                     block.getInput("SUBSTACK")
-                        ? "SUCKDUCK_SUBSTACK"
+                        ? "LuckDuck_SUBSTACK"
                         : "SUBSTACK";
 
                 block.appendStatementInput(name);
@@ -2107,7 +2107,7 @@
         // inside getMatchingConnection().
         //
         // Insertion markers must never acquire
-        // SuckDuck's artificial connections.
+        // LuckDuck's artificial connections.
     }
 
     // =====================================
@@ -2506,7 +2506,7 @@
         let ui = createMenu(
             x,
             y,
-            "SuckDuck • 強制接続"
+            "LuckDuck • 強制接続"
         );
 
         ui.heading(
@@ -2564,7 +2564,7 @@
         let ui = createMenu(
             x,
             y,
-            "SuckDuck V1.2"
+            "LuckDuck V1.2"
         );
 
         ui.heading(
@@ -3200,11 +3200,11 @@
     // Extension
     // =====================================
 
-    class SuckDuck {
+    class LuckDuck {
         getInfo() {
             return {
-                id: "suckDuck",
-                name: "SuckDuck",
+                id: "LuckDuck",
+                name: "LuckDuck",
 
                 color1: "#D0AC28",
                 color2: "#AE8D19",
@@ -3215,7 +3215,7 @@
 
                     command(
                         "setMode",
-                        "SuckDuckを [MODE] にする",
+                        "LuckDuckを [MODE] にする",
                         {
                             MODE: M("modes")
                         }
@@ -3534,12 +3534,12 @@
 
                     reporter(
                         "getStatistics",
-                        "SuckDuckの統計情報"
+                        "LuckDuckの統計情報"
                     ),
 
                     reporter(
                         "getHistory",
-                        "SuckDuckの操作履歴"
+                        "LuckDuckの操作履歴"
                     ),
 
                     command(
@@ -3549,7 +3549,7 @@
 
                     reporter(
                         "getError",
-                        "SuckDuckの最後のエラー"
+                        "LuckDuckの最後のエラー"
                     ),
 
                     command(
@@ -3559,7 +3559,7 @@
 
                     reporter(
                         "version",
-                        "SuckDuckのバージョン"
+                        "LuckDuckのバージョン"
                     )
                 ],
 
@@ -4033,7 +4033,7 @@
     }
 
     Scratch.extensions.register(
-        new SuckDuck()
+        new LuckDuck()
     );
 
     initialize();
