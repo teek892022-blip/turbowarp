@@ -397,6 +397,10 @@ Unlike extensions that simply send requests to external AI services, NeuralNetwo
 
 You control the architecture, training data, weights, biases, and learning process.
 
+## Screenshot
+
+![NeuralNetworkEasily Screenshot](neuralnetworkeasily/image.png)
+
 ## Installation
 
 1. Open [TurboWarp](https://turbowarp.org/editor).
