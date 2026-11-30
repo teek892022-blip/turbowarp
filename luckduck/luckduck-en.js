@@ -1,5 +1,5 @@
-// Name: SuckDuck
-// ID: suckDuck
+// Name: LUCKDUCK
+// ID: LUCKDUCK
 // Description: Universal block connections and shape manipulation.
 // Version: 1.2
 // License: MIT
@@ -8,7 +8,7 @@
     "use strict";
 
     if (!Scratch.extensions.unsandboxed) {
-        throw new Error("SuckDuck requires unsandboxed mode.");
+        throw new Error("LUCKDUCK requires unsandboxed mode.");
     }
 
     let vm = Scratch.vm;
@@ -1791,7 +1791,7 @@
             if (!statementInputs(block).length) {
                 let name =
                     block.getInput("SUBSTACK")
-                        ? "SUCKDUCK_SUBSTACK"
+                        ? "LUCKDUCK_SUBSTACK"
                         : "SUBSTACK";
 
                 block.appendStatementInput(name);
@@ -2107,7 +2107,7 @@
         // inside getMatchingConnection().
         //
         // Insertion markers must never acquire
-        // SuckDuck's artificial connections.
+        // LUCKDUCK's artificial connections.
     }
 
     // =====================================
@@ -2506,7 +2506,7 @@
         let ui = createMenu(
             x,
             y,
-            "SuckDuck • Force connection"
+            "LUCKDUCK • Force connection"
         );
 
         ui.heading(
@@ -2564,7 +2564,7 @@
         let ui = createMenu(
             x,
             y,
-            "SuckDuck V1.2"
+            "LUCKDUCK V1.2"
         );
 
         ui.heading(
@@ -3200,11 +3200,11 @@
     // Extension
     // =====================================
 
-    class SuckDuck {
+    class LUCKDUCK {
         getInfo() {
             return {
-                id: "suckDuck",
-                name: "SuckDuck",
+                id: "LUCKDUCK",
+                name: "LUCKDUCK",
 
                 color1: "#D0AC28",
                 color2: "#AE8D19",
@@ -3215,7 +3215,7 @@
 
                     command(
                         "setMode",
-                        "set SuckDuck to [MODE]",
+                        "set LUCKDUCK to [MODE]",
                         {
                             MODE: M("modes")
                         }
@@ -3534,12 +3534,12 @@
 
                     reporter(
                         "getStatistics",
-                        "SuckDuck statistics"
+                        "LUCKDUCK statistics"
                     ),
 
                     reporter(
                         "getHistory",
-                        "SuckDuck action history"
+                        "LUCKDUCK action history"
                     ),
 
                     command(
@@ -3549,7 +3549,7 @@
 
                     reporter(
                         "getError",
-                        "SuckDuck last error"
+                        "LUCKDUCK last error"
                     ),
 
                     command(
@@ -3559,7 +3559,7 @@
 
                     reporter(
                         "version",
-                        "SuckDuck version"
+                        "LUCKDUCK version"
                     )
                 ],
 
@@ -4033,7 +4033,7 @@
     }
 
     Scratch.extensions.register(
-        new SuckDuck()
+        new LUCKDUCK()
     );
 
     initialize();
