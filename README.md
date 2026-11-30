@@ -1,12 +1,12 @@
-# SuckDuck
+# LuckDuck
 
 **Break the rules of Scratch.**
 
-SuckDuck is an experimental TurboWarp extension that removes the traditional restrictions of Scratch's block connection and type system.
+LuckDuck is an experimental TurboWarp extension that removes the traditional restrictions of Scratch's block connection and type system.
 
 Why should a Boolean block only fit inside a hexagonal input? Why should a reporter never be connected to a stack block? Why should block shapes determine what you are allowed to create?
 
-SuckDuck challenges these restrictions and gives you unprecedented freedom over the Scratch editor.
+LuckDuck challenges these restrictions and gives you unprecedented freedom over the Scratch editor.
 
 ## Features
 
@@ -51,13 +51,13 @@ Experiment with block shape conversion to make blocks fit into otherwise incompa
 1. Open [TurboWarp](https://turbowarp.org/editor).
 2. Open the extension library.
 3. Select **Custom Extension**.
-4. Load the SuckDuck JavaScript file or paste its source code.
+4. Load the LuckDuck JavaScript file or paste its source code.
 5. Enable **Run extension without sandbox**.
 6. Load the extension.
 
 ## Warning
 
-SuckDuck intentionally modifies the internal behavior of the block editor.
+LuckDuck intentionally modifies the internal behavior of the block editor.
 
 Unexpected behavior may include:
 
@@ -70,7 +70,7 @@ Unexpected behavior may include:
 
 Always back up important projects before using this extension.
 
-SuckDuck removes editor restrictions, but it does not guarantee that every possible block arrangement has valid execution semantics.
+LuckDuck removes editor restrictions, but it does not guarantee that every possible block arrangement has valid execution semantics.
 
 ## Compatibility
 
@@ -82,7 +82,7 @@ SuckDuck removes editor restrictions, but it does not guarantee that every possi
 
 Experimental.
 
-SuckDuck is designed for developers, curious users, and anyone interested in exploring the limits of block-based programming.
+LuckDuck is designed for developers, curious users, and anyone interested in exploring the limits of block-based programming.
 
 ## Disclaimer
 
